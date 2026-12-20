@@ -30,4 +30,4 @@ python -B compare.py
 
 ## 来源与许可
 
-个人独立实现，[MIT](LICENSE) © 2026 hft25。格式参考 [datalab-to/indra](https://github.com/datalab-to/indra/tree/94bc666fdfd418a26e4008afc7897bf2cd6e37dc) 的 Page.text 与 CLI。上游代码采用 Apache-2.0，模型另有 OpenRAIL-M 条款。本项目没有复制上游代码或分发模型。
+个人独立实现，[MIT](LICENSE) © 2026 hft25。格式参考 [datalab-to/indra](https://github.com/datalab-to/indra/tree/94bc666fdfd418a26e4008afc7897bf2cd6e37dc) 的 Page.text 与 CLI。上游代码和 Tiny 权重采用 Apache-2.0，默认模型权重采用修改版 OpenRAIL-M。本项目没有复制上游代码或分发模型。
